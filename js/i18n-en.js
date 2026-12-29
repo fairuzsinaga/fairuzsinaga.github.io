@@ -3,6 +3,7 @@ window.TEKS_EN = {
   skip: "Skip to content",
   nav_label: "Main",
   nav_built: "Apps",
+  nav_catatan: "My notes",
   nav_resume: "Resume",
   nav_contact: "Contact",
   theme_label: "Dark mode",

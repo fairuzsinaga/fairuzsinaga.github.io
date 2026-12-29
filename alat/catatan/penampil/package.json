@@ -1,0 +1,10 @@
+{
+  "name": "penampil-3d-catatan",
+  "private": true,
+  "description": "Sumber penampil 3D menu Catatan Saya. Hasil bundelnya sudah ada di js/, jadi situs tidak butuh npm.",
+  "scripts": {
+    "build": "esbuild penampil-urban-farm.js penampil-glb.js --bundle --minify --format=iife --target=es2020 --legal-comments=eof --outdir=../../../js"
+  },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

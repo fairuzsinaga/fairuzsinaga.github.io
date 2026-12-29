@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Farm | Fairuz Irgawan Sinaga</title>
+  <meta name="description" content="Kebun sayur di rumah dengan penyiraman otomatis yang bisa dipantau dari ponsel.">
+  <link rel="canonical" href="https://fairuzdaily.my.id/catatan/urban-farm/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Fairuz Irgawan Sinaga">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:url" content="https://fairuzdaily.my.id/catatan/urban-farm/">
+  <meta property="og:title" content="Urban Farm">
+  <meta property="og:description" content="Kebun sayur di rumah dengan penyiraman otomatis yang bisa dipantau dari ponsel.">
+  <meta property="og:image" content="https://fairuzdaily.my.id/img/catatan/urban-farm-og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fafbfb">
+  <link rel="icon" href="../../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+  <link rel="preload" href="../../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/catatan.css">
+  <script>
+    (function (d) {
+      d.classList.add('js');
+      var t; try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) d.classList.add('dark');
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="lewati" href="#isi">Langsung ke isi</a>
+
+  <header class="nav" id="nav">
+    <div class="wadah nav__isi">
+      <a class="nav__merek" href="../../index.html">Fairuz Irgawan Sinaga</a>
+      <nav aria-label="Utama">
+        <ul class="nav__daftar" id="menu">
+          <li><a href="../../index.html#stack">Tech stack</a></li>
+          <li><a href="../../index.html#built">Aplikasi</a></li>
+          <li><a href="../" aria-current="true">Catatan Saya</a></li>
+          <li><a href="../../resume.html">Resume</a></li>
+          <li><a href="../../index.html#contact">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="nav__alat">
+        <button class="nav__tombol" type="button" id="tema" aria-pressed="false" aria-label="Mode gelap"><svg class="ik ikon-bulan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg><svg class="ik ikon-matahari" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button class="nav__tombol nav__menu" type="button" id="buka-menu" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="isi">
+    <section class="wadah judul-proyek">
+      <div class="judul-proyek__atas"><a class="kembali" href="../"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Catatan Saya</a><a class="tanda-ai" href="#ai">Rancangan dibuat AI</a></div>
+      <h1>Urban Farm</h1>
+      <p>Kebun sayur di rumah dengan penyiraman otomatis yang bisa dipantau dari ponsel.</p>
+      <div class="judul-proyek__status"><ol class="status" aria-label="Status proyek"><li class="lewat"><span>Ide</span></li><li class="kini" aria-current="step"><span>Dirancang</span></li><li><span>Prototipe</span></li><li><span>Berjalan</span></li><li><span>Selesai</span></li></ol>
+</div>
+    </section>
+
+    <section class="wadah penampil" id="model" data-keadaan="memuat" data-jenis="maket"
+      data-skrip="../../js/penampil-urban-farm.js"      aria-label="Model 3D Urban Farm">
+      <div class="panggung" id="panggung">
+        <div class="panggung__poster poster-maket"><img class="hanya-terang" src="../../img/catatan/urban-farm-1.webp" width="1338" height="986" alt="Gambar maket Urban Farm"><img class="hanya-gelap" src="../../img/catatan/urban-farm-1-gelap.webp" width="1338" height="986" alt="Gambar maket Urban Farm"></div>
+        <div class="panggung__kanvas" id="kanvas" tabindex="0" role="group" aria-label="Model 3D. Tombol panah untuk memutar, tambah dan kurang untuk zoom, 0 untuk kembali ke posisi awal."></div>
+        <div class="pin-lapis" id="pin"><button type="button" class="pin" data-bagian="tanaman" aria-label="1, Cabai dan terong" aria-describedby="penjelas" hidden>1</button><button type="button" class="pin" data-bagian="tetes" aria-label="2, Selang tetes" aria-describedby="penjelas" hidden>2</button><button type="button" class="pin" data-bagian="tandon" aria-label="3, Tandon pupuk" aria-describedby="penjelas" hidden>3</button><button type="button" class="pin" data-bagian="panel" aria-label="4, Panel kontrol 12 V" aria-describedby="penjelas" hidden>4</button><button type="button" class="pin" data-bagian="uji" aria-label="5, Alat uji air" aria-describedby="penjelas" hidden>5</button><button type="button" class="pin" data-bagian="listrik" aria-label="6, Kotak listrik 220 V" aria-describedby="penjelas" hidden>6</button><button type="button" class="pin" data-bagian="hidroponik" aria-label="7, Meja hidroponik" aria-describedby="penjelas" hidden>7</button><button type="button" class="pin" data-bagian="saringan" aria-label="8, Saringan air sumur" aria-describedby="penjelas" hidden>8</button></div>
+        <fieldset class="tahapan alat-3d"><legend class="khusus-pembaca">Tahap yang ditampilkan</legend>
+          <label><input type="radio" name="tahap" value="1" checked><span>Prototipe</span></label>
+          <label><input type="radio" name="tahap" value="2"><span>Kebun penuh</span></label>
+        </fieldset>
+        <button type="button" class="alat alat--teks alat-3d" id="atap" aria-pressed="true">Atap</button>
+        <div class="alat-kanan alat-3d">
+          <button type="button" class="alat" id="dekat" aria-label="Perbesar"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <button type="button" class="alat" id="jauh" aria-label="Perkecil"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+          <button type="button" class="alat" id="ulang" aria-label="Kembali ke posisi awal"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9L4 8.5M4 4v4.5h4.5"/></svg></button>
+          <button type="button" class="alat" id="penuh" aria-label="Layar penuh" aria-pressed="false"><svg class="ik masuk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="ik keluar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button>
+        </div>
+        <p class="petunjuk alat-3d" id="petunjuk">Geser modelnya atau pilih angka</p>
+        <div class="penjelas" id="penjelas" hidden>
+          <p class="penjelas__judul"><b id="penjelas-nomor"></b><strong id="penjelas-nama"></strong></p>
+          <button type="button" class="penjelas__tutup" id="penjelas-tutup" aria-label="Tutup penjelasan" hidden><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          <dl><dt>Apa ini</dt><dd id="penjelas-apa"></dd><dt>Cara kerjanya</dt><dd id="penjelas-cara"></dd></dl>
+        </div>
+        <div class="kabar-model" role="status">
+          <div class="kabar kabar--memuat"><p>Menyiapkan model 3D</p><div class="kemajuan"><i id="kemajuan"></i></div></div>
+          <div class="kabar kabar--gagal"><p><strong>Model 3D gagal dimuat.</strong> Yang tampil sekarang versi gambarnya.</p><button type="button" class="tombol tombol--garis" id="coba">Coba lagi</button></div>
+          <div class="kabar kabar--belum"><p><strong>Model 3D belum dibuat.</strong> Sementara ini gambarnya dulu.</p></div>
+        </div>
+      </div>
+      <ol class="bagian-model" id="bagian">
+        <li><button type="button" data-bagian="tanaman" aria-pressed="false"><b>1</b><span class="nama">Cabai dan terong</span></button><p class="apa">Tanaman dalam polybag. Mulai dari 12, nanti menjadi 40.</p><p class="cara">Sensor di media tanam mengukur kelembapannya. Penyiraman terjadwal pagi dan sore, dan dilewati bila medianya masih basah.</p></li>
+        <li><button type="button" data-bagian="tetes" aria-pressed="false"><b>2</b><span class="nama">Selang tetes</span></button><p class="apa">Selang kecil yang membawa larutan pupuk ke setiap polybag.</p><p class="cara">Pompa mendorong larutan lewat saringan halus ke selang. Di ujungnya, tiap polybag mendapat tetesan pelan, jadi airnya sempat meresap.</p></li>
+        <li><button type="button" data-bagian="tandon" aria-pressed="false"><b>3</b><span class="nama">Tandon pupuk</span></button><p class="apa">Tempat air yang sudah dicampur pupuk. Larutan untuk tanaman buah dan sayur daun dipisah.</p><p class="cara">Pompanya terendam di dalam. Dua pelampung memberi tahu tandon penuh atau hampir habis, dan pompa terkunci sebelum airnya habis.</p></li>
+        <li><button type="button" data-bagian="panel" aria-pressed="false"><b>4</b><span class="nama">Panel kontrol 12 V</span></button><p class="apa">Otak kebun ini: komputer kecil bernama ESP32.</p><p class="cara">Panel membaca semua sensor, lalu menyalakan atau mematikan pompa. Datanya dikirim lewat WiFi supaya bisa dilihat dari ponsel.</p></li>
+        <li><button type="button" data-bagian="uji" aria-pressed="false"><b>5</b><span class="nama">Alat uji air</span></button><p class="apa">Pengukur keasaman (pH), kepekatan pupuk (EC), dan suhu air.</p><p class="cara">Ambil sedikit air ke gelas uji, lalu celupkan sensornya. Hasilnya muncul di layar pemantau bersama sarannya. Kadar besi tetap perlu diuji di lab.</p></li>
+        <li><button type="button" data-bagian="listrik" aria-pressed="false"><b>6</b><span class="nama">Kotak listrik 220 V</span></button><p class="apa">Satu-satunya tempat listrik rumah masuk, sengaja jauh dari air.</p><p class="cara">Di dalamnya, 220 V diubah menjadi 12 V, dan hanya 12 V yang masuk ke kebun. Ada pengaman yang memutus listrik bila arusnya bocor.</p></li>
+        <li><button type="button" data-bagian="hidroponik" aria-pressed="false"><b>7</b><span class="nama">Meja hidroponik</span></button><p class="apa">Dua meja, 120 lubang untuk sayur daun. Dibangun di tahap kedua.</p><p class="cara">Pompa mengalirkan larutan ke pipa tanpa henti. Air menggenang tipis di sekitar akar, lalu kembali ke tandon.</p></li>
+        <li><button type="button" data-bagian="saringan" aria-pressed="false"><b>8</b><span class="nama">Saringan air sumur</span></button><p class="apa">Dua tabung penyaring sebelum air masuk ke tandon. Dibangun di tahap kedua.</p><p class="cara">Air sumur melewati lapisan penyaring yang menahan besi, karena besi bisa menyumbat selang tetes. Dipakai bila hasil uji air memang membutuhkannya.</p></li>
+      </ol>
+      <p class="kecil catatan-model">Maket ini mengikuti ukuran gambar kerja 29 Desember 2026: lahan 8 x 6 m. Masih konsep, jadi bisa berubah setelah prototipe dicoba.</p>
+    </section>
+
+    <section class="wadah" aria-label="Tentang pemakaian AI"><div class="catatan-ai" id="ai"><p><strong>Rancangan ini dibuat dengan AI.</strong> Ide dan kebutuhannya dari saya. Riset, gambar, model 3D, dan draf tulisannya dihasilkan AI. Belum pernah dirakit dan belum diperiksa ahlinya, jadi jangan langsung ditiru, terutama bagian listriknya.</p></div></section>
+    <section class="wadah baris"><h2>Tujuan</h2><div class="baca"><p class="utama-teks">Saya ingin punya kebun yang sudah memakai otomatisasi, kondisinya bisa saya pantau, dan alatnya saya rakit sendiri. Yang penting buat saya, rancangan ini benar-benar bisa diterapkan.</p><p>Panennya saya harapkan cukup untuk dapur sendiri, dan kalau berlebih bisa dibagi ke tetangga.</p><p>Prototipenya saya anggap berhasil kalau tanamannya tumbuh sampai panen pertama, dan penyiramannya jalan dua minggu berturut-turut tanpa saya siram sendiri.</p></div></section>
+    <section class="wadah baris"><h2>Latar belakang</h2><div class="baca"><p>Sehari-hari saya membuat aplikasi, jadi hampir semua yang saya kerjakan ada di layar. Saya ingin mencoba membuat sesuatu yang hasilnya bisa dipegang, bahkan dimakan.</p><p>Pilihannya jatuh ke sawi, cabai, terong, dan sayuran sejenis. Menyiram tanaman gampang terlewat kalau sedang sibuk, jadi saya penasaran apakah bagian itu bisa dikerjakan alat, sementara saya memantaunya dari ponsel.</p><p>Saya belum tahu ini akan berhasil atau tidak. Karena itu saya mulai dari 12 polybag dulu, merakitnya sendiri, dan mencatat prosesnya di sini.</p></div></section>
+    <section class="wadah baris"><h2>Rencananya</h2>
+      <div>
+        <div class="baca"><p>Saya mulai dari prototipe 12 polybag cabai dan terong. Kalau itu sudah jalan, baru diperluas menjadi kebun penuh dengan meja hidroponik untuk sayur daun.</p></div>
+        <div class="dua-tahap">
+          <div><h3>Prototipe</h3><dl><div><dt>Tanaman</dt><dd>12 polybag cabai dan terong</dd></div><div><dt>Cara siram</dt><dd>Irigasi tetes</dd></div><div><dt>Status</dt><dd>Belum dirakit</dd></div></dl>
+            <button type="button" class="ke-model" data-ke-tahap="1" hidden>Lihat di model <svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+          <div><h3>Kebun penuh</h3><dl><div><dt>Tanaman</dt><dd>28 cabai, 12 terong, 120 lubang sayur daun</dd></div><div><dt>Cara siram</dt><dd>Irigasi tetes dan hidroponik DFT</dd></div><div><dt>Syarat</dt><dd>Prototipe sudah jalan</dd></div></dl>
+            <button type="button" class="ke-model" data-ke-tahap="2" hidden>Lihat di model <svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+        </div>
+      </div>
+    </section>
+    <section class="wadah baris"><h2>Catatan perjalanan</h2>
+      <ol class="linimasa">
+        <li class="nanti"><p class="kecil">Berikutnya</p><h3>Uji air dan ukur lahan</h3><p>Uji air sumur bor, lalu pastikan ukuran dan arah lahan.</p></li>
+        <li><p class="kecil"><time datetime="2026-12-29">29 Desember 2026</time></p><h3>Dari keinginan jadi gambar</h3><p>Saya mulai menyusun konsepnya: metode tanam, daftar alat, lalu gambar kebunnya. Keputusan pertama saya adalah mengerjakan prototipe dulu. Toren sudah ada dan airnya jernih, tetapi belum diuji di lab.</p></li>
+      </ol>
+    </section>
+    <section class="wadah galeri-bagian" id="galeri"><h2>Galeri</h2>
+      <p class="kecil galeri-ket">Semuanya gambar buatan AI, bukan foto.</p>
+      <ul class="galeri">
+        <li><button type="button" data-foto="0"><img src="gambar/prototipe-kecil.webp" data-besar="gambar/prototipe.webp" width="1800" height="1273" loading="lazy" alt="Gambar kerja prototipe 12 polybag"><span aria-hidden="true">Gambar kerja prototipe 12 polybag</span></button></li>
+        <li><button type="button" data-foto="1"><img src="gambar/tampak-kecil.webp" data-besar="gambar/tampak.webp" width="1800" height="1273" loading="lazy" alt="Tampak depan dan samping"><span aria-hidden="true">Tampak depan dan samping</span></button></li>
+        <li><button type="button" data-foto="2"><img src="gambar/alur-air-kecil.webp" data-besar="gambar/alur-air.webp" width="1800" height="1273" loading="lazy" alt="Alur air dari sumur sampai tanaman"><span aria-hidden="true">Alur air dari sumur sampai tanaman</span></button></li>
+        <li><button type="button" data-foto="3"><img src="gambar/dashboard-kecil.webp" data-besar="gambar/dashboard.webp" width="1800" height="1273" loading="lazy" alt="Rancangan layar pemantau, datanya masih contoh"><span aria-hidden="true">Rancangan layar pemantau, datanya masih contoh</span></button></li>
+      </ul>
+    </section>
+    <section class="wadah baris"><h2>Pelajaran sejauh ini</h2>
+      <ul class="pelajaran">
+        <li><strong>Air jernih belum tentu aman untuk tanaman.</strong> Besi yang terlarut tidak kelihatan, jadi air sumur bor perlu diuji dulu.</li>
+        <li><strong>Sawi dan cabai butuh larutan nutrisi yang berbeda.</strong> Karena itu tandonnya saya pisah.</li>
+        <li><strong>Listrik 220 V sebaiknya jauh dari air.</strong> Pekerjaannya dilakukan atau diperiksa tukang listrik.</li>
+      </ul>
+    </section>
+
+    <section class="obrolan" id="obrolan">
+      <div class="wadah obrolan__isi">
+        <div>
+          <h2>Pernah mencoba yang serupa?</h2>
+          <p>Saya masih belajar, dan kebun ini belum terbukti apa-apa. Kalau kamu pernah menanam cabai di polybag, merakit penyiraman otomatis, atau mengurus air sumur bor yang banyak besinya, saya ingin dengar pengalamanmu, termasuk yang gagal. Kalau kamu baru mau mulai juga, ceritakan saja rencanamu. Siapa tahu kita bisa saling bantu.</p>          <button type="button" class="tombol tombol--garis" id="salin-tautan" data-tautan="https://fairuzdaily.my.id/catatan/urban-farm/">Salin tautan halaman</button>
+        </div>
+        <div>
+          <p class="tanpa-js">Tulis ke <a href="mailto:fairuzirgawan77@gmail.com?subject=Catatan%20Saya%3A%20Urban%20Farm">fairuzirgawan77@gmail.com</a>. Komentar tampil di sini setelah saya baca.</p>
+          <form class="formulir" id="formulir" data-email="fairuzirgawan77@gmail.com" data-subjek="Catatan Saya: Urban Farm">
+            <div class="isian"><label for="nama">Nama</label><input id="nama" name="nama" autocomplete="name" maxlength="60" required aria-describedby="nama-salah"><p class="salah" id="nama-salah" hidden>Isi namamu dulu, nama panggilan juga boleh.</p></div>
+            <div class="isian"><label for="pesan">Ada satu hal yang kamu harap sudah tahu sebelum mulai berkebun?</label><textarea id="pesan" name="pesan" rows="4" maxlength="1500" required placeholder="Tulis pengalaman, saran, atau pertanyaanmu" aria-describedby="pesan-salah"></textarea><p class="salah" id="pesan-salah" hidden>Pesannya masih kosong.</p></div>
+            <div class="formulir__kaki"><button class="tombol" id="kirim">Kirim lewat email</button><p class="kecil">Komentar tampil setelah saya baca. Alamat emailmu tidak ikut ditampilkan.</p></div>
+          </form>
+          <div class="terkirim" id="terkirim" tabindex="-1" hidden><h3>Tinggal tekan kirim di aplikasi emailmu.</h3><p>Kalau aplikasinya tidak terbuka, salin pesanmu dan kirim ke <a href="mailto:fairuzirgawan77@gmail.com">fairuzirgawan77@gmail.com</a>.</p><div class="terkirim__aksi"><button type="button" class="tombol" id="salin-pesan">Salin pesan</button><button type="button" class="tombol tombol--garis" id="tulis-lagi">Ubah pesan</button></div></div>
+          <div class="komentar-kosong" id="komentar-kosong"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-4 4v-4H4z"/></svg><p>Belum ada obrolan di sini. Kamu boleh jadi yang pertama.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah kaki__isi">
+      <span>© <span id="tahun">2026</span> Fairuz Irgawan Sinaga</span>
+      <ul>
+        <li><a href="mailto:fairuzirgawan77@gmail.com">Email</a></li>
+        <li><a href="https://github.com/fairuzsinaga">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/fairuzirgawansinaga/">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+  <dialog class="foto" id="foto" aria-labelledby="foto-judul">
+    <div class="foto__kepala"><p id="foto-judul"></p>
+      <button type="button" class="alat" id="foto-lalu" aria-label="Gambar sebelumnya"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" class="alat" id="foto-lanjut" aria-label="Gambar berikutnya"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button type="button" class="alat" id="foto-tutup" aria-label="Tutup"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="foto__isi" tabindex="0"><img id="foto-gambar" alt=""></div>
+  </dialog>
+  <p class="khusus-pembaca" role="status" id="kabar"></p>
+  <script src="../../js/main.js"></script>
+  <script src="../../js/catatan.js"></script>
+</body>
+</html>
