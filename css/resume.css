@@ -1,0 +1,27 @@
+/* resume.css: hanya untuk resume.html, termasuk cetak A4 satu halaman. */
+.cv-wadah { max-width: 56rem; padding-block: clamp(2.5rem, 6vw, 5rem) var(--space-bagian); }
+.cv__alat { display: none; }
+.js .cv__alat { display: block; }
+.cv__kepala { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-6); }
+.cv h1 { font-size: var(--text-2xl); font-weight: var(--weight-bold); letter-spacing: var(--tracking-judul); line-height: var(--leading-judul); }
+.cv__peran { margin-top: var(--space-1); color: var(--text-muted); font-size: var(--text-lg); }
+.cv__kontak { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-6); margin-top: var(--space-4); font-size: var(--text-sm); }
+.cv section { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: var(--space-3) var(--space-8); margin-top: var(--space-10); padding-top: var(--space-6); border-top: var(--garis) solid var(--border); }
+.cv h2 { font-size: var(--text-base); letter-spacing: 0; line-height: var(--leading-isi); }
+.cv h3 { font-size: var(--text-base); font-weight: var(--weight-bold); }
+.cv__waktu { color: var(--text-muted); font-size: var(--text-sm); }
+.cv__kerja + .cv__kerja { margin-top: var(--space-8); }
+.cv__butir { margin-top: var(--space-3); padding-left: var(--space-5); list-style: disc; }
+.cv__butir li + li { margin-top: var(--space-1); }
+.cv__butir li::marker { color: var(--border-strong); }
+@media (max-width: 47.99rem) { .cv section { grid-template-columns: minmax(0, 1fr); } }
+
+@page { size: A4; margin: 16mm; }
+@media print {
+  /* cetak selalu terang, apa pun tema layar */
+  html, html.dark { color-scheme: light; --bg: var(--color-netral-0); --text: var(--color-netral-950); --text-muted: var(--color-netral-700); --primary: var(--color-petrol-700); --border: var(--color-netral-200); font-size: 13px; }
+  .nav, .lewati, .js .cv__alat { display: none; }
+  .cv-wadah { padding: 0; max-width: none; }
+  .cv section { grid-template-columns: 9rem minmax(0, 1fr); break-inside: avoid-page; margin-top: var(--space-6); padding-top: var(--space-5); }
+  .cv a { text-decoration: none; }
+}
